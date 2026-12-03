@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Aushang Erholung Dezember</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root { --navy: #1F2A44; --grau: #5A6275; --linie: #C9CED8; --gruen: #7CB342; }
+  @page { size: A4 portrait; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 210mm; height: 297mm; background: #fff; }
+  body { font-family: "Nunito", "Helvetica Neue", Arial, sans-serif; color: var(--navy); font-weight: 700; }
+  .page { position: relative; width: 210mm; height: 297mm; padding: 12mm 15mm 10mm; display: flex; flex-direction: column; overflow: hidden; }
+
+  .brand .name { font-size: 12mm; font-weight: 900; line-height: 1; }
+  .brand .tag { font-size: 6mm; font-weight: 800; margin-top: 1mm; color: var(--grau); }
+  .brand .claim { font-size: 5.5mm; font-weight: 800; color: var(--gruen); margin-top: 1mm; }
+
+  .title { margin-top: 9mm; border-top: 1.2mm solid var(--navy); border-bottom: 1.2mm solid var(--navy); padding: 6mm 4mm; text-align: center; }
+  .title h1 { font-size: 15mm; font-weight: 900; line-height: 1.05; }
+  .title .sub { font-size: 7mm; font-weight: 800; color: var(--grau); margin-top: 2mm; }
+
+  .days { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin-top: 9mm; }
+  .card { border: 0.8mm solid var(--navy); border-radius: 6mm; padding: 7mm 5mm; text-align: center; }
+  .card .wd { font-size: 9mm; font-weight: 900; line-height: 1; }
+  .card .date { font-size: 7mm; font-weight: 800; margin-top: 1.5mm; color: var(--grau); }
+  .card .state { margin-top: 6mm; font-size: 11mm; font-weight: 900; line-height: 1.05; padding: 4mm 2mm; border-top: 0.5mm dashed var(--linie); }
+  .card .state small { display: block; font-size: 6mm; font-weight: 800; margin-bottom: 1mm; color: var(--grau); }
+  .card .note { margin-top: 1mm; font-size: 5mm; font-weight: 700; color: var(--grau); }
+
+  .why { margin-top: 9mm; text-align: center; font-size: 6.6mm; line-height: 1.4; font-weight: 700; }
+  .why strong { font-weight: 900; }
+
+  .normal { margin-top: auto; border: 0.5mm solid var(--linie); border-radius: 4mm; padding: 4mm 5mm; }
+  .normal .nt { font-size: 5mm; font-weight: 900; text-align: center; margin-bottom: 3mm; }
+  .normal .row { display: flex; justify-content: center; gap: 4mm; flex-wrap: wrap; }
+  .normal .day { display: flex; align-items: center; gap: 1.5mm; font-size: 4.6mm; }
+  .normal .hv { font-weight: 900; white-space: nowrap; }
+
+  .foot { display: flex; justify-content: space-between; align-items: center; margin-top: 5mm; padding-top: 3mm; border-top: 0.5mm solid var(--linie); font-size: 5mm; font-weight: 800; }
+  .foot .web { font-weight: 900; font-size: 5.5mm; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="brand">
+    <div class="name">Paderkinderleben</div>
+    <div class="tag">Kindersitz Experte</div>
+    <div class="claim">Sicherheit die mitwächst!</div>
+  </div>
+
+  <div class="title">
+    <h1>Geänderte<br>Öffnungszeiten</h1>
+    <div class="sub">Erholung darf auch mal sein.</div>
+  </div>
+
+  <div class="days">
+    <div class="card">
+      <div class="wd">Freitag</div>
+      <div class="date">4.12.</div>
+      <div class="state"><small>nur vormittags</small>9 – 12 Uhr</div>
+      <div class="note">nachmittags geschlossen</div>
+    </div>
+    <div class="card">
+      <div class="wd">Samstag</div>
+      <div class="date">5.12.</div>
+      <div class="state"><small>ganztägig</small>geschlossen</div>
+      <div class="note">&nbsp;</div>
+    </div>
+  </div>
+
+  <div class="why">
+    Kurz vor dem Weihnachtstrubel <strong>tanken wir Kraft</strong>,<br>
+    damit wir danach wieder <strong>mit ganz viel Herz</strong><br>für euch da sind. 
+    Danke für euer Verständnis!
+  </div>
+
+  <div class="normal">
+    <div class="nt">Ab Montag, 7.12., wieder wie gewohnt:</div>
+    <div class="row">
+      <div class="day">Mo <span class="hv">15–18</span></div>
+      <div class="day">Di <span class="hv">10–17</span></div>
+      <div class="day">Do <span class="hv">9–13</span></div>
+      <div class="day">Fr <span class="hv">9–12 · 15–18</span></div>
+      <div class="day">Sa <span class="hv">9–14</span></div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <div>Bis bald im Laden!</div>
+    <div class="web">www.paderkinderleben.de</div>
+  </div>
+</div>
+</body>
+</html>
