@@ -66,6 +66,15 @@
 
 ---
 
+### 🃏 „Der Sitz aus dem Netz" — Aha-Karussell
+- **Konzept:** 10-Slide-Aha-Karussell, Familie mit Online-Sitz, der nicht passt → Beratung → Codewort SICHER
+- **Text fertig:** [outputs/karussell-der-sitz-aus-dem-netz-2026-12-04.md](../outputs/karussell-der-sitz-aus-dem-netz-2026-12-04.md)
+- **Ziel:** Beratungsanfragen, anpinnen
+- **Status:** Text fertig, Canva + echte Bewertung/Fotos fehlen noch
+- **Erfasst:** 04.12.2026
+
+---
+
 ## Umgesetzte Stories & Karussells
 
 _(Hier eintragen, sobald veröffentlicht — mit Datum)_
