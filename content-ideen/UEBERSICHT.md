@@ -13,6 +13,8 @@ Hier landen alle Ideen für Social Media und Business. Einfach in die passende D
 | [themen-pool.md](themen-pool.md) | Themen-Sammlung & Expertenwissen als Content |
 | [business-ideen.md](business-ideen.md) | Produkt- & Geschäftsideen (Freebook, Verleih, Meditation, ...) |
 
+**Wie Stories & Karussells gebaut werden:** [../reference/social-media-strategie/](../reference/social-media-strategie/README.md) (Aha-Karussell + Storyflow 28 Tage in Sandras Stimme)
+
 ---
 
 ## So funktioniert dieser Ordner

@@ -54,6 +54,7 @@ Claude sollte sich immer über `/prime` am Session-Start orientieren, dann mit v
 | `plans/`     | Projektpläne aus `/plan`. Umsetzen mit `/implement`.                                         |
 | `outputs/`   | Deliverables, Analysen, Reports, Session-Logs aus `/shutdown`.                               |
 | `reference/` | Hilfreiche Dokumentation, Vorlagen und Patterns für verschiedene Workflows.                  |
+|              | `social-media-strategie/` — **Pflicht für jeden Instagram-Content:** Aha-Karussell (10 Slides) + Storyflow 28-Tage-Story-Rotation, gemischt mit Sandras Brand Voice (Mischregeln, Codewörter, Einwand-Kompass im README). |
 | `scripts/`   | Automatisierungs- und Tooling-Skripte.                                                       |
 |              | `gewinnspielkarte.py [beschnitt_mm] [ausgabe.pdf]` erzeugt die Gewinnspielkarte (DIN A6 quer, zweiseitig, CMYK-Druck-PDF mit Chamäleon). Texte stehen direkt im Skript. |
 |              | `kassenbericht_a4.py [ausgabe.xlsx]` und `kassenbericht_a4_pdf.py [ausgabe.pdf]` erzeugen die Kassenbericht-Vorlage, die eine DIN-A4-Seite (quer) komplett ausfüllt (15 Zeilen, Excel mit Endbestand-Formel bzw. druckfertige PDF). |
