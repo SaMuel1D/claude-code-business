@@ -13,7 +13,7 @@
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html, body { width: 210mm; height: 297mm; background: #fff; }
   body { font-family: "Nunito", "Helvetica Neue", Arial, sans-serif; color: var(--navy); font-weight: 700; }
-  .page { position: relative; width: 210mm; height: 297mm; padding: 9mm 13mm 7mm; display: flex; flex-direction: column; overflow: hidden; }
+  .page { position: relative; width: 210mm; height: 297mm; padding: 9mm 13mm 10mm; display: flex; flex-direction: column; overflow: hidden; }
   .bubble { position: absolute; border-radius: 50%; opacity: .45; z-index: 0; }
   .page > *:not(.bubble):not(.ch) { position: relative; z-index: 1; }
   svg.ch { position: absolute; display: block; z-index: 2; }
@@ -38,7 +38,7 @@
   /* Regeln */
   .rules { margin-top: 4.5mm; }
   .rules .intro { font-size: 4.3mm; font-weight: 700; color: var(--navy); margin-top: 1mm; }
-  ol { list-style: none; margin-top: 2.5mm; display: grid; grid-template-columns: 1fr; row-gap: 1.1mm; }
+  ol { list-style: none; margin-top: 2.5mm; display: grid; grid-template-columns: 1fr; row-gap: 0.7mm; }
   li { display: flex; align-items: center; gap: 3.5mm; font-size: 4.15mm; line-height: 1.25; font-weight: 700; }
   li b { flex: none; width: 6.6mm; height: 6.6mm; border-radius: 50%; background: var(--gruen); color: #fff; font-weight: 900; font-size: 3.9mm;
          display: flex; align-items: center; justify-content: center; }
@@ -63,7 +63,7 @@
 
   .foot { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 2.6mm; border-top: 0.5mm solid var(--hellblau); }
   .foot .name { font-size: 5.4mm; font-weight: 900; color: var(--blau); }
-  .foot .tag { font-size: 3.6mm; font-weight: 800; color: var(--navy); }
+  .foot .tag { font-size: 4.2mm; font-weight: 800; color: var(--navy); }
   .foot .claim { font-size: 4.6mm; font-weight: 900; color: var(--gruen-d); }
 </style>
 </head>
@@ -162,7 +162,7 @@
   </div>
 
   <div class="foot">
-    <div><div class="name">Paderkinderleben</div><div class="tag">Kindersitz Experte</div></div>
+    <div style="display:flex;align-items:baseline;gap:3mm"><span class="name">Paderkinderleben</span><span class="tag">· Kindersitz Experte</span></div>
     <div class="claim">einfach.sicher.sein.</div>
   </div>
 </div>
